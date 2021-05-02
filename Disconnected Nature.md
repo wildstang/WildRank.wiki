@@ -1,5 +1,3 @@
-## Disconnected Nature
-
 ### Web Servers
 It is important to understand the application's relationship with web servers. In order to be both flexible and offline, the application was designed so only a generic web server is needed to use most features. A few features do require a custom web server. These features are uploading and importing results directly from either a local or remote web server. Only a single "central server" needs to be using a custom web server to use these features, but if manual file transfer is desired to avoid a wireless connection, all clients must be running this web server. Further discussion of configurations can be found in the [Synchronization Concepts](Synchronization-Concepts) section.
 

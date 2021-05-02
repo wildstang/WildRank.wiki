@@ -1,5 +1,3 @@
-## Synchronization Concepts
-
 ### Provided Tools
 LiamRank provides a plethora of tools to help users share results in a variety of networked and non-networked configurations. All tools currently require admin privileges to use.
 
