@@ -1,5 +1,5 @@
 ### Provided Tools
-LiamRank provides a plethora of tools to help users share results in a variety of networked and non-networked configurations. All tools currently require admin privileges to use.
+WildRank provides a plethora of tools to help users share results in a variety of networked and non-networked configurations. All tools currently require admin privileges to use.
 
 #### Upload to Server
 Any client can upload its results to a custom server's `/uploads` directory. This does not immediately share the results with any other clients, but does make them available through that custom server.
