@@ -1,4 +1,4 @@
-LiamRank currently contains 7 different result analysis modes.
+WildRank currently contains 7 different result analysis modes.
 
 ## Team Rankings
 The team ranking page assists a user in ranking teams based off a selection of metrics. The team rank, number, and value are displayed on the left and more team details, as well as, controls are on the right. 
