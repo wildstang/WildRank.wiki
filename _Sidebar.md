@@ -1,8 +1,0 @@
-* [Home](home)
-* [Disconnected Nature](Disconnected-Nature)
-* [Synchronization Concepts](Synchronization-Concepts)
-* [App Configuration](App-Configuration)
-* [Scouting Configuration](Scouting-Configuration)
-* [Execution](Execution)
-* [Scouting](Scouting)
-* [Analysis](Analysis)
