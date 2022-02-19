@@ -62,3 +62,7 @@ Like all of my personal software work, WildRank is free and open source software
 
 ## 2023
 As you can likely tell by now, I am very invested in and passionate about this project. But that doesn't mean I'm blind. WildRank has a lot of flaws that couldn't be solved before competition. The goal for the 2023 season is to rewrite data handling to be more efficient and support more features. All long term issues can be found [here](https://github.com/wildstang/WildRank/issues?q=is%3Aopen+is%3Aissue+label%3A%22long+term%22).
+
+
+## Deployment
+WildRank will see its first live matches when WildStang attends the Central Illinois Regional week 3. The combined WildStang and Plus One scouting team will also be using WildRank at the Midwest Regional during week 6. If you see us there feel free to stop by and check it out. You can run your own instance either via the included docker-compose file or python web server.
