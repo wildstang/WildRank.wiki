@@ -1,25 +1,16 @@
-### Provided Tools
-WildRank provides a plethora of tools to help users share results in a variety of networked and non-networked configurations. All tools currently require admin privileges to use.
+## Provided Tools
+WildRank's data transfer tools have been consolidated to center around a single "Transfer Raw Data" page. This page allows selective transfer of any app data over either network or file transfer using zip archives.
 
-#### Upload to Server
-Any client can upload its results to a custom server's `/uploads` directory. This does not immediately share the results with any other clients, but does make them available through that custom server.
+### Local Transfer
+The most straight-forward way to transfer data is a local file transfer. The selected data types will have their raw data files exported into a zip archive that can be downloaded to the device or attached storage. Once moved to another device the zip archive can be selected and selectively imported from.
 
-#### Import from Server
-As mentioned above, a custom server can maintain a set of results to share with other clients. Theoretically, any client can pull these results down, however, some browsers prevent pulling data from unknown servers. This will always work when the client is that of the custom server.
+### Server Transfer
+Server transfers work exactly like local transfer but instead the zip archive is automatically transferred to and from a central server. However, there are more catches with this method. Most browsers block accessing other servers via the opposite HTTPS configuration making it difficult to transfer between a master server and local instances.
 
-#### Export to Zip
-Any client can export its raw data to a zip archive. This includes both result and event data (not images). So, if other clients need event data, but cannot access an internet connection this method can be used.
-
-#### Import from Zip
-Any client can also import results and event data from a zip archive. Event data will not be overridden if it already exists for the current event. If that is a problem, the "Reset" function can be of use, but don't forget to backup any results the client may have.
-
-#### Export to CSV
+### Export to CSV
 Any client can export a combined set of its results to a CSV file. This file may be viewed in any spreadsheeting program, such as Excel.
 
-#### Process from CSV
-A basic script, `/python/csv2xls.py`, exists to help a user convert an exported CSV file to a more organized XLS spreadsheet.
-
-### Transfer Methods
+## Transfer Methods
 Valid non-controversial transfer methods include Ethernet connections, cellular networks, and manual file transfer with a flash drive. QR codes and NFC transfer have been tried and considered, but both limit the maximum transfer size and provide relatively slow transfer rates.
 
 ### Concepts
