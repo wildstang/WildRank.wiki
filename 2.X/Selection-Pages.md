@@ -135,6 +135,7 @@ Adds a button above a given options list.
 ## List of Selection Pages
 
 | script            | left type | right type | mini-picklist |
+| ----------------- | --------- | ---------- | ------------- |
 | coach.js          | match     |            |               |
 | distro.js         | key       | team       |               |
 | match-overview.js | match     |            |               |
