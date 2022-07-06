@@ -1,5 +1,8 @@
+- [Home](./Home)
+
 **2.X**
 - [Architecture](./Architecture)
+- [Running the App](./Running)
 - [Blank/Index Pages](./Blank-Pages)
 - [Selection Pages](./Selection-Pages)
 - [Config](./Config)
