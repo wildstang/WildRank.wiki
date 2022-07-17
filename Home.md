@@ -1,6 +1,6 @@
 # About WildRank
 
-WildRank is an FRC scouting app developed by the [WildStang Robotics Program](http://www.wildstang.org/ws_wp/). It is an offline progressive web app (PWA), meaning it can be run on practically any modern web browser and "installed" to be run even when offline. The app includes a custom web server to support some more advanced features, but for the most part is able to be run with any generic web server. Finally, the app is licensed with the Mozilla Public License 2.0 (MPL 2) so you can develop your own custom version for your team.
+WildRank is an FRC scouting app developed by the [WildStang Robotics Program](http://www.wildstang.org/ws_wp/). It is an offline progressive web app (PWA), meaning it can be run on practically any modern web browser and can be "installed" to be run even when offline. The app includes a custom web server to support some more advanced features, but for the most part is able to be run with any generic web server. Finally, the app is licensed with the Mozilla Public License 2.0 (MPL 2) so you can develop your own custom version for your team.
 
 ## Current State of WildRank
 
