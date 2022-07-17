@@ -1,6 +1,6 @@
 # Licensing
 
-WildRank is licensed with the Mozilla Public License version 2.0. A copy of the license text can be found in `LICENSE`. The best place to answer your question is on the official [MPL 2.0 FAQ](https://www.mozilla.org/en-US/MPL/2.0/FAQ/), however, I will summarize some FRC related points here.
+WildRank is licensed with the Mozilla Public License version 2.0. A copy of the license text can be found in `LICENSE`. The best place to answer your question is at the official [MPL 2.0 FAQ](https://www.mozilla.org/en-US/MPL/2.0/FAQ/), however, I will summarize some FRC related points here.
 
 ## MPL 2 Summary
 

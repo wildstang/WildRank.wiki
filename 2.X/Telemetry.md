@@ -8,7 +8,7 @@ This information helps give us a better idea of how other teams host the applica
 
 ## Disabling Telemetry
 
-Telemetry can be disabled on server startup by changing the `REPORT` variable near the top of the server source to `False`. Technically, according to the MPL this is a modification and requires publishing of the server source code under the same terms, however, we will wave it for that specific change.
+Telemetry can be disabled on server startup by changing the `REPORT` variable near the top of the server source to `False`. Technically, according to the MPL, this is a modification and requires publishing of the server source code under the same terms, however, we will wave it for that specific change.
 
 ## Public Telemetry
 
