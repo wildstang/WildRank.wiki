@@ -8,4 +8,4 @@ As this is being written we are in the 2022 offseason. The WildStang program jus
 
 One of the goals of the update is to significantly improve the documentation in the wiki. Since we are in the offseason and 2.0.0 is definitely not ready yet this wiki contains sections for both 1.X and 2.X.
 
-WildStang is attending two offseason competitions this summer, [R2OC](https://r2oc.org) and [MROC](https://www.team930.com/mroc). This will be the first test of some of the new features of 2.0.0.
+WildStang is attending two offseason competitions this summer, [R2OC](https://r2oc.org) and [MROC](https://www.team930.com/mroc). This may be the first test of some of the new features of 2.0.0.
