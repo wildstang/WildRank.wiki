@@ -7,6 +7,7 @@
 - [Selection Pages](./Selection-Pages)
 - [Config](./Config)
 - [DAL](./DAL)
+- [Utils](./Utils)
 - [Telemetry](./Telemetry)
 - [Licensing](./Licensing)
 

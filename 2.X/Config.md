@@ -50,7 +50,7 @@ Determines if all global app settings configurations are valid. Returns a boolea
 
 Determines if all annual game configurations for the current year are valid. Returns a boolean response, prints errors to console.
 
-#### validate_[config name](config_name)
+#### validate_{config name}(config_name)
 
 Determines if the config of a given name is valid to that config's expectations. Returns a boolean response, prints errors to console.
 - config_name
