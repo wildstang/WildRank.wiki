@@ -4,7 +4,7 @@ Well I did it again. I made another scouting app. Does the FRC community need an
 
 ## Links
 
-- [Demo](https://wildrank.wildstang.dev)
+- [Demo](https://wildrank.app)
 - [Source](https://github.com/wildstang/wildrank)
 - [Documentation (WIP)](https://github.com/wildstang/wildrank/wiki)
 
