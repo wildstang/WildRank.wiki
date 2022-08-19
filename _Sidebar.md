@@ -9,6 +9,7 @@
 - [DAL](./DAL)
 - [Inputs](./Inputs)
 - [Utils](./Utils)
+- [Extras](./Extras)
 - [Telemetry](./Telemetry)
 - [Licensing](./Licensing)
 
