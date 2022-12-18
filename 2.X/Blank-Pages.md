@@ -5,13 +5,27 @@
 ## List of Blank Pages
 
 - about.js
+- cache.js
+- config-debug.js
+- config-generator.js
+- edit-coach.js
 - event-generator.js
 - events.js
+- export.js
 - home.js
 - index.js
 - progress.js
 - random.js
+- schedule-importer.js
 - scout.js
 - settings.js
-- test.js
 - transfer-raw.js
+- misc/2022-score-estimator.js
+- misc/district-counter.js
+- misc/event-planner.js
+- misc/international-counter.js
+- misc/match-counter.js
+- misc/revival-counter.js
+- misc/score-counter.js
+- misc/team-profile.js
+- misc/test.js

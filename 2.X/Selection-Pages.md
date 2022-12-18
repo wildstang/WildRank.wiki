@@ -137,6 +137,7 @@ Adds a button above a given options list.
 | script            | left type | right type | mini-picklist |
 | ----------------- | --------- | ---------- | ------------- |
 | coach.js          | match     |            |               |
+| cycles.js         | custo     |            | x             |
 | distro.js         | key       | team       |               |
 | match-overview.js | match     |            |               |
 | matches.js        | match     |            |               |
@@ -146,6 +147,7 @@ Adds a button above a given options list.
 | plot.js           | key       | team       |               |
 | ranker.js         | custom    |            |               |
 | results.js        | custom    |            | x             |
+| scatter.js        | key       | key        |               |
 | sides.js          | team      | team       |               |
 | teams.js          | team      |            | x             |
 | users.js          | custom    |            |               |

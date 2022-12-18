@@ -22,6 +22,26 @@ In order to provide more context to the [TBA matches by year graph](https://www.
 
 To satisfy a curiosity about the number of district teams that compete in regional events after the [change in rules on their champs eligibility](https://www.firstinspires.org/robotics/frc/blog/2022-district-team-championship-advancement-and-new-resources), I created this page to count the number of district teams attending regionals. This page finds every regional event in the given year that includes teams competing in a district competition. It displays the number of teams attending these regionals, as well as, the number of district teams attending and the percent of the teams this makes up. It also calculates totals for all regional events. By default this uses the current configuration year, but can be changed by setting the URL parameter `year` to the desired year. This tool will be less insightful after 2022 due to the rule change, but district teams are still allowed to compete in regional events so it won't be useless or broken. It would also be interesting to count how many of these teams qualified for the championship at these regionals (or created a wildcard) but that would require a lot more work.
 
+### Event Planner
+
+Finds events based on several criteria.
+
+### International Counter
+
+Counts the number of international teams at regionals.
+
+### Revival Counter
+
+Counts the number of teams that have gone inactive then come back.
+
+### Score Counter
+
+Calculates scoring statistics throughout the years.
+
+### Team Profile
+
+Builds a team history page with TBA data.
+
 ## Other
 
 ### Input Tester
