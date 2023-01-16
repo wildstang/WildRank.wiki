@@ -137,11 +137,12 @@ Adds a button above a given options list.
 | script            | left type | right type | mini-picklist |
 | ----------------- | --------- | ---------- | ------------- |
 | coach.js          | match     |            |               |
-| cycles.js         | custo     |            | x             |
+| cycles.js         | custom    |            | x             |
 | distro.js         | key       | team       |               |
 | match-overview.js | match     |            |               |
 | matches.js        | match     |            |               |
-| picklists.js      | custom    | match      |               |
+| multipicklists.js | teams     | match      |               |
+| picklists.js      | teams     | match      |               |
 | pits.js           | teams     |            |               |
 | pivot.js          | key       | team       |               |
 | plot.js           | key       | team       |               |

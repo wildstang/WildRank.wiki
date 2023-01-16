@@ -18,6 +18,7 @@
 - random.js
 - schedule-importer.js
 - scout.js
+- scouter-scheduler.js
 - settings.js
 - transfer-raw.js
 - misc/2022-score-estimator.js

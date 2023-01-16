@@ -160,3 +160,9 @@ Applys the current theme to the application. Chooses theme from cookie.
 Converts a given value to a 2 byte hex string.
 - value
   - Numeric value to convert.
+
+#### find_team_placeholders(text)
+
+Finds placeholder text in a string for a opponent or partner team.
+- text
+  - String to find placeholder text in.

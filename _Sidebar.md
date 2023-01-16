@@ -3,6 +3,7 @@
 **2.X**
 - [Architecture](./Architecture)
 - [Running the App](./Running)
+- [PWA / Offline](./PWA)
 - [Blank/Index Pages](./Blank-Pages)
 - [Selection Pages](./Selection-Pages)
 - [Config](./Config)

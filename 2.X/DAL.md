@@ -82,6 +82,10 @@ Returns an array of team keys with several filters.
 - types
   - Array of input types to filter keys by.
 
+#### get_placeholder_keys()
+
+Return an array of all single team keys with placeholders.
+
 #### get_result_keys(cycle=true, types=[])
 
 Returns an array of result keys.
@@ -89,6 +93,14 @@ Returns an array of result keys.
   - Either a boolean representation of whether or not to include cycle or a string representing which cycle to include.
 - types
   - Array of input types to filter by.
+
+#### find_matches(alliance_a, alliance_b=[])
+
+Finds all matches where the given teams are in the alliances.
+- alliance_a
+  - A required array of team numbers in the same alliance.
+- alliance_b
+  - An opional array of team numbers in the opposing alliance to a.
 
 #### get_results(teams=[], sort=true)
 
@@ -137,6 +149,30 @@ Computes and adds a given set of smart stats to a result.
   - Result to pull stats from and add stats to.
 - stats
   - Array of smart stat configurations to compute.
+
+#### build_relative_alliances(team_num, match_id)
+
+Builds an object with opponent and partner alliance team numbers.
+- team_num
+  - String team number.
+- match_id
+  - String match id.
+
+#### num_complete_matches()
+
+Determines how many matches have been completely scouted.
+
+#### num_quali_matches()
+
+Replaces opponentX and partnerX with the appropriate team number.
+- text
+  - String to replace placeholders in.
+- alliances
+  - Object with properties opponents and partners with lists of team numbers.
+
+#### fill_team_numbers(text, alliances)
+
+Determines how many qualification matches are at the event.
 
 #### get_name(id, stat='mean')
 
