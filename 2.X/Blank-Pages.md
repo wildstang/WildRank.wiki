@@ -14,6 +14,7 @@
 - export.js
 - home.js
 - index.js
+- notes.js
 - progress.js
 - random.js
 - schedule-importer.js

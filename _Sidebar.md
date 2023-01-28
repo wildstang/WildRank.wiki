@@ -1,6 +1,7 @@
 - [Home](./Home)
 
 **2.X**
+- [WR2 Summary](./Whats-New)
 - [Architecture](./Architecture)
 - [Running the App](./Running)
 - [PWA / Offline](./PWA)
