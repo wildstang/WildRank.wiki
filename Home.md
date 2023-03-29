@@ -5,5 +5,4 @@ WildRank is an FRC scouting app developed by the [WildStang Robotics Program](ht
 ## Current State of WildRank
 
 Data from our first -very successful- season of using WildRank can be found in the [wildstang/2022_scouting_data](https://github.com/wildstang/2022_scouting_data) repo.
-But the year is now 2023 and we are now beta testing a brand new version of WildRank.
-You can read about the new update [here](./Whats-New) and you can find documentation for both versions of the app in this wiki.
+You can read about the version 2 update [here](./Whats-New) and you can find documentation for both versions of the app in this wiki.
