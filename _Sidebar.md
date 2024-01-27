@@ -1,4 +1,5 @@
 - [Home](./Home)
+- [What's New](./Whats-New-3)
 - [Architecture](./Architecture)
 - [Running the App](./Running)
 - [PWA / Offline](./PWA)

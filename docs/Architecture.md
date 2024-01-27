@@ -1,4 +1,4 @@
-# WildRank 2.0 Architecture
+# WildRank 2+ Architecture
 
 Version 2 adds 3 new subsystems to improve the development and user experiences. This includes a new Input subsystem to streamline interface design, a new Config subsystem to allow simplier interaction with config files, and a new Data Abstraction Layer to allow more powerful and immediate access to the data and interesting statistics.
 
